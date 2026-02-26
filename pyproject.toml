@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "strands-calc-agent"
 version = "0.1.0"
 description = "Calculator agent with HITL approval"
-dependencies = []
+dependencies = ["strands-agents", "mcp"]
 
 [project.scripts]
 strands-calc-agent = "agent.agent:main"
