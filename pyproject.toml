@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strands-calc-agent"
+version = "0.1.0"
+description = "Calculator agent with HITL approval"
+dependencies = []
+
+[project.scripts]
+strands-calc-agent = "agent.agent:main"
+strands-calc-server = "server.server:main"
+
+[tool.setuptools.packages.find]
+include = ["agent*", "hooks*", "server*"]
+exclude = ["sessions*"]
